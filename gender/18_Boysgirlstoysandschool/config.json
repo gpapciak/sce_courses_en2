@@ -1,0 +1,702 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "en"
+	},
+	"slides": [
+		{
+			"id": "994626d3-ec2b-4800-852e-2f6f7e99f4e1",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "994626d3-ec2b-4800-852e-2f6f7e99f4e1"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Cha-gender-square_bhbvcz.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Boys, girls, toys and school**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "cfae3dc6-00af-4d2f-a22e-07e44634c8c9",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cfae3dc6-00af-4d2f-a22e-07e44634c8c9"
+			},
+			"data": {
+				"before": {
+					"contentType": "text",
+					"content": "## She’s about to face another dilemma, this time involving her quiet 5-year-old son Cha. \n",
+					"label": "\n"
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/GE_Cha-gender_ihbd5e.jpg",
+					"label": "## Unlike his sister, Cha hates football. He prefers doing other things.\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to compare the content",
+				"doneText": "Continue",
+				"title": "Asta and Cha",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "dfd6fae6-ce7a-420a-a2ff-bbf88915d876",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dfd6fae6-ce7a-420a-a2ff-bbf88915d876"
+			},
+			"data": {
+				"before": {
+					"label": "",
+					"content": "fit_content_assets/GE_Mod4_AS11a-gender_fxxbwr.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "",
+					"content": "## Cha loves playing with his sister’s toys. He loves spending time with his grandmother. He really wants to learn how to cook.",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Scratch to reveal the content",
+				"doneText": "Continue",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "af518d54-c884-4dbb-917a-afe07b788da2",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "af518d54-c884-4dbb-917a-afe07b788da2"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_AS11b-gender_ub5wi8.jpg",
+						"caption": "## Cha has just started going to school. \n## One afternoon, Asta gets a visit from Cha’s teacher. \n"
+					},
+					{
+						"image": "fit_content_assets/GE_Mod4_AS11c-gender_qfvcyn.jpg",
+						"caption": "## The teacher is worried about Cha’s behaviour. He’s not behaving the same as other boys. \n## He doesn’t like football, he likes playing with dolls and he loves cooking and being at home. \n"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ac68d85b-9e27-466f-a9a0-e8bb5f431d0d",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "How do you think Asta should react? ",
+							"questionId": "eaffd9a2-6ccf-4a32-bd4b-0bd9f9e315bf",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "She should talk to Cha and explain he shouldn’t be doing things that girls usually do.",
+								"correct": false,
+								"answerId": "97d6b2f5-4dc3-4108-808e-11b8d96514b1",
+								"type": "text"
+							},
+							{
+								"content": "She should take away Cha’s toys without saying anything and hope he becomes more like a ‘proper’ boy. ",
+								"correct": false,
+								"answerId": "7655fe39-ead5-44ef-97d7-e387d727add3",
+								"type": "text"
+							},
+							{
+								"content": "She should tell the teacher she wants her children to grow and play however they want. ",
+								"correct": true,
+								"answerId": "f1bb1ae7-9b54-4ed0-ab0b-ad1ec84bd6b2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ac68d85b-9e27-466f-a9a0-e8bb5f431d0d"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "7b369cef-f539-4e6d-93c4-bde9169c429d",
+						"content": "She should talk to Cha and explain he shouldn’t be doing things that girls usually do.",
+						"correct": false
+					},
+					{
+						"id": "fdc1c92d-d3a7-41b6-92e3-32b9be38f234",
+						"content": "She should take away Cha’s toys without saying anything and hope he becomes more like a ‘proper’ boy. ",
+						"correct": false
+					},
+					{
+						"id": "b831e394-cffd-4376-8e1d-a58a67d80da0",
+						"content": "She should tell the teacher she wants her children to grow and play however they want. ",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "Since joining SCE, Asta has become more aware of gender norms and how they limit the lives of girls and boys. She does not want her children to be restricted by gender norms and stereotypes, so she should tell the teacher she wants her children to grow and play however they want.\n",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "How do you think Asta should react? ",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "2da00ccf-fb65-44e0-af99-2bc32c2abe22",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2da00ccf-fb65-44e0-af99-2bc32c2abe22"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_Cha-with-toys-gender_m73p3m.jpg",
+						"caption": "## Cha is happy to continue being himself and letting his imagination guide his play – rather than being limited to society’s expectations.  "
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b9ad159c-b79f-4caf-b0e5-6c975cad63c8",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b9ad159c-b79f-4caf-b0e5-6c975cad63c8"
+			},
+			"data": {
+				"before": {
+					"contentType": "text",
+					"content": "## Asta has another visitor, her neighbour. \n",
+					"label": "## The neighbour says that she and her husband have to make a difficult decision. \n\n"
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/GE_Mod4_AS8a-gender_orud38.jpg",
+					"label": "## They have to choose either secondary school for their daughter, who is top of the class in her primary school, or a bicycle for her son, who has already finished secondary school. \n## They do not have enough money for both.\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "Drag to compare the content",
+				"doneText": "Continue",
+				"title": "<p><br>Neighbour's dilemma</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d985e511-efc7-43d1-a8e8-096c52eba185",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d985e511-efc7-43d1-a8e8-096c52eba185"
+			},
+			"data": {
+				"before": {
+					"label": "## Her neighbour reflects back on her own childhood. \n\n",
+					"content": "fit_content_assets/GE_Mod4_AS8b-gender_fgedpl.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "## <font color=#C5192D>It wasn’t because she didn’t work hard.</font>\n",
+					"content": "## She didn’t finish her secondary education. ",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "Scratch to reveal the content",
+				"doneText": "Continue",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "31cf2313-f601-4f8b-a9e3-1bb169e9bf84",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "31cf2313-f601-4f8b-a9e3-1bb169e9bf84"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_AS8b-gender_fgedpl.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "## Can you think of possible reasons why she didn’t finish?\n",
+						"imagePosition": "Bottom",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>Here are some: \n* She became pregnant. \n* Her parents arranged for her to be married. \n* The school was far away and it was not safe for girls to travel there.\n* She had to flee conflict.\n* She was missing too much school due to heavy periods. \n* She had to help at home with younger siblings and housework.\n* Her parents couldn’t afford it.\n",
+						"imagePosition": "Middle",
+						"captionStyle": "Transparent Dark Text"
+					},
+					{
+						"content": "fit_content_assets/GE_Mod4_AS8c-gender_ur56yt.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## The neighbour wants her daughter to have the chance she didn’t – just as Asta felt about Fatima. ",
+						"imagePosition": "Top",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## She really wants to make sure that her daughter gets a better education than she did. \n\n## ** If you have children, does this feeling resonate with you?**",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c46877b3-4674-4e71-8f80-435f4e02f25f",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c46877b3-4674-4e71-8f80-435f4e02f25f"
+			},
+			"data": {
+				"content": null,
+				"prompt": "Select an item to see more",
+				"focus": true,
+				"doneText": "Continue",
+				"list": [
+					{
+						"content": "<h2>He says: \n* Their son needs the bike to get to work to earn money.\n* Their daughter doesn’t need education as she is going to get married soon.\n",
+						"title": "<h2>Her husband is determined to spend the money on their son. "
+					}
+				],
+				"title": "<p>The neighbour's husband</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "aca92760-bccc-43f1-896c-9309ba7d26a6",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<br> Which of the following do you think would be good arguments from Asta for investing in their daughter’s education?",
+							"questionId": "802437fe-5b21-4c26-9e4f-1f8454afcf8d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "All of the above.",
+								"correct": true,
+								"answerId": "0ae322b9-dccd-4fa8-bd0d-7a0a1ac16a4a",
+								"type": "text"
+							},
+							{
+								"content": "Educated women can earn more money.\n",
+								"correct": false,
+								"answerId": "69f06737-97d9-43d2-919a-7998c8d66e36",
+								"type": "text"
+							},
+							{
+								"content": "Educated women can support their children better. \n",
+								"correct": false,
+								"answerId": "963cd68a-2f84-4c1d-8550-1fc3c01fe3fb",
+								"type": "text"
+							},
+							{
+								"content": "Educated women can support their partner in making good decisions for the family.\n",
+								"correct": false,
+								"answerId": "87f9e455-089b-471e-aad2-104c8d3dd1b4",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "aca92760-bccc-43f1-896c-9309ba7d26a6"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "d33759aa-76ff-485b-9d62-031f736ea581",
+						"content": "All of the above.",
+						"correct": true
+					},
+					{
+						"id": "edfdcbc6-53b3-4bda-b2bb-e9a38b63259e",
+						"content": "Educated women can earn more money.\n",
+						"correct": false
+					},
+					{
+						"id": "e81b5cf1-2288-48bd-ac7d-f4404a6a5b0c",
+						"content": "Educated women can support their children better. \n",
+						"correct": false
+					},
+					{
+						"id": "08646a5b-de7e-42d8-adeb-c48971488c34",
+						"content": "Educated women can support their partner in making good decisions for the family.\n",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "All of the above are true.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "<br> Which of the following do you think would be good arguments from Asta for investing in their daughter’s education?",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1bbf9655-9a17-4712-9276-e010398e028c",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1bbf9655-9a17-4712-9276-e010398e028c"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_AS8a-gender_orud38.jpg",
+						"caption": "## We will come back to the neighbour’s dilemma in the next course.\n"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "23f1e30f-b7da-43ae-aa5d-f4a441325161",
+			"type": "exit",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "23f1e30f-b7da-43ae-aa5d-f4a441325161"
+			},
+			"data": {
+				"content": "<h2>Next we will hear how Asta's daughter is disadvantaged at school - just because she is a girl.</h2>",
+				"buttonText": "Exit Lesson",
+				"title": "You're doing great!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Boys, girls, toys and school",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6105723244a836c7eee0c"
+}

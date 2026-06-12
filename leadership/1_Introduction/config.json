@@ -1,0 +1,1367 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "en"
+	},
+	"slides": [
+		{
+			"id": "2f803548-38d5-4cb6-baf3-31676c7524a5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2f803548-38d5-4cb6-baf3-31676c7524a5"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S56_gcwgjq.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **Introduction**\n",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c1215ecf-4463-4167-b45b-f203c756978a",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c1215ecf-4463-4167-b45b-f203c756978a"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/Leadership_21._Awa_Emilienne_Megha_-_Art_Numerique-1000_g4zps6.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h1>Welcome!</h1><h2>This course on <strong>Leadership</strong> is the third in the series of  UN Women's Second Chance Education (SCE) courses.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/IND_Mina_Devi_UN_Women-Priya_Naresh_and_Aniket_Kolkar-1000_bpd1gv.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## First, we’ll recap some of the ideas from the live session. You’ll see examples of how those ideas might apply in different situations.  ",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/UNW-S58_dnsdvk.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "## We hope it will get you thinking about **yourself** as a leader – as an agent of change.  \n",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3bacaa1e-d3c8-48d3-9f93-f511041cd5d2",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3bacaa1e-d3c8-48d3-9f93-f511041cd5d2"
+			},
+			"data": {
+				"before": {
+					"label": "### You might think of a leader as someone charismatic, extroverted and persuasive, someone who inspires other people to share their vision and work towards a common goal. \n\n",
+					"content": "fit_content_assets/UNW-L58_adqtxw.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n\n",
+					"content": "## But at its core, being a leader is more simple than that. It is about being an **agent of change** – bringing about change. ",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "Scratch to reveal the content",
+				"doneText": "Continue",
+				"title": "Why is leadership important?",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "09232c98-a50f-47c0-a735-fac0a51b5020",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "09232c98-a50f-47c0-a735-fac0a51b5020"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "fit_content_assets/GE__Ancestras_w600_uaej7n.jpg",
+						"contentType": "image"
+					},
+					{
+						"content": "<h2>Listen to this summary of what leadership is about. See if you can spot how leadership is described.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/LE_Mod1_AUD01_mfgkz2.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "Scroll to see more",
+				"doneText": "Continue",
+				"preventFocus": false,
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "bc2b1498-4a0e-466d-8800-63794e304119",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bc2b1498-4a0e-466d-8800-63794e304119"
+			},
+			"data": {
+				"prompt": "Read more",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "Continue",
+				"content": [
+					"## Putting your hand up and saying, “I’ll do that, I’ll get involved”.",
+					"## Being able to see a problem, work out how to solve it, and do it.",
+					"## **Just making little differences**."
+				],
+				"title": "Here are the things that stood out for us.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b3b34ab8-363a-45d4-88f7-66b4abfa40e5",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b3b34ab8-363a-45d4-88f7-66b4abfa40e5"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L60_znwuvt.jpg",
+						"caption": "## The emphasis is on making something happen, because change doesn’t happen by itself. Many people suffer from injustice. Maybe your children are unable to get a good education; or you cannot get decent housing; or you cannot afford healthy food; or you lack electricity. "
+					},
+					{
+						"image": "fit_content_assets/UNW-L61_axyojs.jpg",
+						"caption": "## Anyone who makes small steps to try to bring about change for these or other reasons, in their own or other people’s lives, is a leader. "
+					},
+					{
+						"image": "fit_content_assets/CAM_Community_UN_Women_1_-600_m9qxuy.jpg",
+						"caption": "## And it’s the same in the commercial world. Women and men who try out new ideas for solving a problem, or to fill a gap that leads to new products and new businesses, no matter how small, are the leaders.\n"
+					},
+					{
+						"image": "",
+						"caption": "<h2>Let's test out some examples.</h2>"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "49ea0125-8e9a-4b09-b759-3e3b151bafb1",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Pick one answer.</p>",
+							"content": "<p class=\"text-sm\"><br>In which of the scenarios below is a woman showing leadership?</p>",
+							"questionId": "75b5186a-320c-439a-b039-217dcf81a5d3",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "She is a single mother who brings up her children on her own.",
+								"correct": false,
+								"answerId": "c52c066d-0fa5-4a65-9453-b9d222c9c7df",
+								"type": "text"
+							},
+							{
+								"content": "She decides to regularly check in on her elderly neighbours.",
+								"correct": false,
+								"answerId": "6796e29b-6a37-4d50-b7ff-636c8e4e9db4",
+								"type": "text"
+							},
+							{
+								"content": "She accompanies someone to the hospital because they are too afraid to go alone. ",
+								"correct": false,
+								"answerId": "549535c7-75ae-42f5-8560-251fd1b0f98c",
+								"type": "text"
+							},
+							{
+								"content": "She volunteers at the local women’s centre.",
+								"correct": false,
+								"answerId": "43fc313d-65d0-4e6e-9cde-01d37e17280a",
+								"type": "text"
+							},
+							{
+								"content": "She organizes a group of women to plant trees on an unused patch of land. ",
+								"correct": false,
+								"answerId": "80e0224e-8671-4516-820b-620ac9854e25",
+								"type": "text"
+							},
+							{
+								"content": "All the above.",
+								"correct": true,
+								"answerId": "b23361fd-80fc-46d7-9c51-d4d7ddd5b339",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "49ea0125-8e9a-4b09-b759-3e3b151bafb1"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "44d326b4-5020-4d4d-a2a1-20a8f39d7c6b",
+						"content": "She is a single mother who brings up her children on her own.",
+						"correct": false
+					},
+					{
+						"id": "0ea989c8-4673-44fe-9fb7-db5919b6c8cf",
+						"content": "She decides to regularly check in on her elderly neighbours.",
+						"correct": false
+					},
+					{
+						"id": "59a21c37-67c6-4c9b-b245-a1fc6c897a69",
+						"content": "She accompanies someone to the hospital because they are too afraid to go alone. ",
+						"correct": false
+					},
+					{
+						"id": "74d35340-b2c2-47a5-b21d-71f6a1c363d0",
+						"content": "She volunteers at the local women’s centre.",
+						"correct": false
+					},
+					{
+						"id": "d456c0e2-ccef-400a-a565-8f3140ff2b3e",
+						"content": "She organizes a group of women to plant trees on an unused patch of land. ",
+						"correct": false
+					},
+					{
+						"id": "dfc9fb79-d08a-40df-b44f-146926b6de72",
+						"content": "All the above.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "**All** of these examples show women demonstrating leadership.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "<p class=\"text-sm\"><br>In which of the scenarios below is a woman showing leadership?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Pick one answer.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "774bb21e-7827-4ed9-8069-2cc49c6af727",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Men are naturally better leaders.",
+							"content": "True or false?",
+							"questionId": "4e1a22ee-69bc-472c-bdb5-45badefe87f3",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "d133f2bf-a9cb-4fdf-a3fa-2d819f2b8611",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "5b0f23d5-8c37-4048-b789-cb298eb194c3",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "774bb21e-7827-4ed9-8069-2cc49c6af727"
+			},
+			"data": {
+				"buttonText": "Men are naturally better leaders.",
+				"categories": [
+					{
+						"text": "True",
+						"correct": false
+					},
+					{
+						"text": "False",
+						"correct": true
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>No, this is false!</p>",
+					"correct": "That's correct!",
+					"text": "<p><strong>Both</strong> women and men can be excellent leaders. It might seem like there are more men leaders because the way society is set up, it's harder for women to get into leadership positions.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "True or false?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "144f8587-88d5-4ffa-a630-29fe67d8c207",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>You have to be an extrovert - very outgoing - to be a leader.</p>",
+							"questionId": "c2bb76e4-7279-4db6-9086-e5b069c93b7e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": false,
+								"answerId": "0ccac9a4-df52-4a9c-aac7-ab82b32b8bcd",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": true,
+								"answerId": "37912aab-e430-4937-a6c0-c38efff7b91a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "144f8587-88d5-4ffa-a630-29fe67d8c207"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "b2f6dcf1-e5e7-4c9c-8100-1db7b4c21707",
+						"content": "True",
+						"correct": false
+					},
+					{
+						"id": "ad8338d6-d7cb-4a4b-9ee0-88e60b43a5ff",
+						"content": "False",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>No, this is false!</p>",
+					"correct": "That's correct!",
+					"text": "<p>You don't have to be an extrovert to be a leader. Many excellent leaders are quiet and thoughtful.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "<p>You have to be an extrovert - very outgoing - to be a leader.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b8a725c5-f21a-4094-a453-974a9dcd6afe",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "Being a leader means being an agent of change.",
+							"questionId": "cca2efae-f3de-4de7-8603-f602b902a5da",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## False",
+								"correct": false,
+								"answerId": "9d8e7bb3-462b-4a20-b56b-f598acd11b39",
+								"type": "text"
+							},
+							{
+								"content": "## True",
+								"correct": true,
+								"answerId": "d373ffc6-91c3-4ffe-944b-2caca3b8a00e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b8a725c5-f21a-4094-a453-974a9dcd6afe"
+			},
+			"data": {
+				"answers": {
+					"correct": "## True",
+					"incorrect": [
+						"## False"
+					]
+				},
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>No, this is true.</p>",
+					"correct": "That's correct!",
+					"text": "<p>Being a leader means being an agent of change – someone who brings about change.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Circle the correct answer",
+				"title": "Being a leader means being an agent of change.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f959bc02-7ecd-44ad-9190-f9d6b32fe505",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "Being empathetic and good at listening is an important quality in leadership. ",
+							"questionId": "427b1be0-3480-4415-a200-b7a901f5086e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "True",
+								"correct": true,
+								"answerId": "a8fa9e5c-044b-4a62-87da-efd775379be0",
+								"type": "text"
+							},
+							{
+								"content": "False",
+								"correct": false,
+								"answerId": "ba9cb7bf-eb90-40f8-84dd-1cb7ec20157c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f959bc02-7ecd-44ad-9190-f9d6b32fe505"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "45503888-5bb6-4189-982f-6adf39b12d6b",
+						"content": "True",
+						"correct": true
+					},
+					{
+						"id": "818e369d-4812-4b7d-8b10-3ac88ba34fd6",
+						"content": "False",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>No, this is true!</p>",
+					"correct": "That's correct!",
+					"text": "<p>The best leaders can see things from other people's point of view. They really listen.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "Being empathetic and good at listening is an important quality in leadership. ",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d0c25746-1c61-4bed-b3fe-0e1aab7778fa",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## Leadership is about telling people what to do.",
+							"questionId": "3dea5c5d-54c7-425e-a581-fd9e0ed4e444",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## True",
+								"correct": false,
+								"answerId": "fdfe9246-a0bb-4f99-beb1-7725ba3956f6",
+								"type": "text"
+							},
+							{
+								"content": "## False",
+								"correct": true,
+								"answerId": "bfa8294f-2c43-40b9-8e0d-94d3f2d7cf12",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "d0c25746-1c61-4bed-b3fe-0e1aab7778fa"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "## Leadership is about telling people what to do."
+				},
+				"answers": {
+					"correct": "## False",
+					"incorrect": [
+						"## True"
+					]
+				},
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>No, this is false!</p>",
+					"correct": "That's correct!",
+					"text": "<p>Leadership is not about telling people what to do. A leader <strong>motivates and inspires</strong> others through their own example and by communicating their vision, not by issuing commands.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "75640979-7e56-4d27-b188-3f73508af29e",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Choose <strong>all</strong> the answers you think are true.</p>",
+							"content": "<p class=\"text-sm\"><br>Why are there more men leaders than women leaders in public life?</p>",
+							"questionId": "cf98044d-3c91-4a03-8450-65f8d659015b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Men are naturally much better at communicating than women. ",
+								"correct": false,
+								"answerId": "77397f9b-9006-48d6-a46f-fe219c2c8216",
+								"type": "text"
+							},
+							{
+								"content": "Girls are often brought up to think of themselves in caring or support roles rather than as leaders.",
+								"correct": true,
+								"answerId": "c2369a14-6577-4c09-b574-90c6173dc8f6",
+								"type": "text"
+							},
+							{
+								"content": "It’s hard for women to be leaders when their time and energy is spent on childcare and domestic work.",
+								"correct": true,
+								"answerId": "af4d9edf-63b4-4ba5-9e09-98ea900637a7",
+								"type": "text"
+							},
+							{
+								"content": "Women don’t want to be leaders. ",
+								"correct": false,
+								"answerId": "a45bf114-16e1-4d49-ac41-1555a032c0c4",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "75640979-7e56-4d27-b188-3f73508af29e"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "Continue",
+				"answers": [
+					{
+						"id": "083b4de9-5d2a-4266-808c-7be67787a5be",
+						"content": "Men are naturally much better at communicating than women. ",
+						"correct": false
+					},
+					{
+						"id": "f4631c4f-1c5f-4322-ad38-5ce7835f311c",
+						"content": "Girls are often brought up to think of themselves in caring or support roles rather than as leaders.",
+						"correct": true
+					},
+					{
+						"id": "0b2ddab0-8e66-4a4e-bb32-6fd779e84c01",
+						"content": "It’s hard for women to be leaders when their time and energy is spent on childcare and domestic work.",
+						"correct": true
+					},
+					{
+						"id": "dc02400b-4ac4-42be-8f13-5fa50f19af2c",
+						"content": "Women don’t want to be leaders. ",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It’s simply not true that men are naturally better at communicating than women, nor that women don’t want to be leaders. \n<br><br>Many, many women would make excellent leaders but all their time and energy goes on childcare and domestic work. And girls and boys tend to be raised with different expectations about their role in society, as you will have seen in the Gender course. \n",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Select the correct answer",
+				"title": "<p class=\"text-sm\"><br>Why are there more men leaders than women leaders in public life?</p>",
+				"titleType": "text",
+				"subtitle": "<p>Choose <strong>all</strong> the answers you think are true.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1e14bb03-be16-4bc6-9338-60e53bc73470",
+			"type": "title",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1e14bb03-be16-4bc6-9338-60e53bc73470"
+			},
+			"data": {
+				"buttonText": "OK, let's go!",
+				"exitButton": false,
+				"title": "Key qualities of leadership",
+				"titleType": "html",
+				"subtitle": "## Are the qualities in the following slides usually helpful or unhelpful in a leader?",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b890ba0c-a5e0-4151-a2dd-2c6d14b3a040",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "controlling, commanding",
+							"content": "Helpful or unhelpful in a leader?",
+							"questionId": "a72e2c32-8d33-4dd9-a358-cfa16737d165",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Helpful",
+								"correct": false,
+								"answerId": "8cdd143b-7305-4719-9361-b54ebe1e5b55",
+								"type": "text"
+							},
+							{
+								"content": "Unhelpful",
+								"correct": true,
+								"answerId": "f6cc468f-b875-4854-a409-eccd08817ee1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b890ba0c-a5e0-4151-a2dd-2c6d14b3a040"
+			},
+			"data": {
+				"buttonText": "controlling, commanding",
+				"categories": [
+					{
+						"text": "Helpful",
+						"correct": false
+					},
+					{
+						"text": "Unhelpful",
+						"correct": true
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It's usually **unhelpful** for a leader to be controlling, commanding.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Helpful or unhelpful in a leader?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a1b53771-3927-48f2-8ce1-89b74a249c94",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "empathetic, supportive",
+							"content": "Helpful or unhelpful in a leader?",
+							"questionId": "c8529e9b-8736-408d-beb1-48583426bddd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Helpful",
+								"correct": true,
+								"answerId": "017ff9c0-ea92-45d5-aad1-5d64f0318dd9",
+								"type": "text"
+							},
+							{
+								"content": "Unhelpful",
+								"correct": false,
+								"answerId": "1dfa7568-0bc2-4e6b-9504-5ed0d4985eb4",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a1b53771-3927-48f2-8ce1-89b74a249c94"
+			},
+			"data": {
+				"buttonText": "empathetic, supportive",
+				"categories": [
+					{
+						"text": "Helpful",
+						"correct": true
+					},
+					{
+						"text": "Unhelpful",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It's usually **helpful** for a leader to be empathetic, supportive.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Helpful or unhelpful in a leader?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9ed7d754-5f06-49b0-9abf-74aad8e8a2eb",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "dictatorial, dominating",
+							"content": "Helpful or unhelpful in a leader?",
+							"questionId": "fdce2396-28de-4396-8265-a173bc321586",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Helpful",
+								"correct": false,
+								"answerId": "6ce3e759-963a-45b6-b3a2-52fcd2cf10d8",
+								"type": "text"
+							},
+							{
+								"content": "Unhelpful",
+								"correct": true,
+								"answerId": "10794361-a1cc-441f-9fe5-7e16f2ab1217",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "9ed7d754-5f06-49b0-9abf-74aad8e8a2eb"
+			},
+			"data": {
+				"buttonText": "dictatorial, dominating",
+				"categories": [
+					{
+						"text": "Helpful",
+						"correct": false
+					},
+					{
+						"text": "Unhelpful",
+						"correct": true
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It's usually **unhelpful** for a leader to be dictatorial, dominating.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Helpful or unhelpful in a leader?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "18abd89e-fdec-4678-9a99-5183bc8e674f",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "decisive, enthusiastic",
+							"content": "Helpful or unhelpful in a leader?",
+							"questionId": "297a4a82-c596-4145-a668-1be27b090826",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "Helpful",
+								"correct": true,
+								"answerId": "7e538b18-6208-49fc-993d-bed08e35902a",
+								"type": "text"
+							},
+							{
+								"content": "Unhelpful",
+								"correct": false,
+								"answerId": "93b66801-83cc-4471-a0bb-2cb5fe478729",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "18abd89e-fdec-4678-9a99-5183bc8e674f"
+			},
+			"data": {
+				"buttonText": "decisive, enthusiastic",
+				"categories": [
+					{
+						"text": "Helpful",
+						"correct": true
+					},
+					{
+						"text": "Unhelpful",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It's usually **helpful** for a leader to be decisive, enthusiastic.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Helpful or unhelpful in a leader?",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "20a349f8-feb2-402c-8746-8a86faa82adc",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "20a349f8-feb2-402c-8746-8a86faa82adc"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "",
+						"caption": "## It’s not usually helpful for a leader to be dictatorial, dominating, controlling, commanding or forceful. \n## Leaders like that make people act through fear and do not get the best out of them. "
+					},
+					{
+						"image": "fit_content_assets/UNW-L63_gurjgm.jpg",
+						"caption": "## In contrast, a leader who is empathetic, enthusiastic, persuasive, decisive and supportive is more likely to inspire people to do their very best."
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f472674e-1e49-4b2d-b2fa-6409c2bfba81",
+			"type": "exit",
+			"subtype": "default",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "f472674e-1e49-4b2d-b2fa-6409c2bfba81"
+			},
+			"data": {
+				"content": "## In the next lesson, we'll meet some inspiring women who are bringing about change.",
+				"buttonText": "<p>Exit lesson</p>",
+				"title": "Nice work!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "Introduction",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6105923244a836c7ef815"
+}

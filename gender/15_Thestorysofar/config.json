@@ -1,0 +1,902 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "ltr",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "en"
+	},
+	"slides": [
+		{
+			"id": "95fa6452-0d49-4877-8a9e-806192593ec1",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "95fa6452-0d49-4877-8a9e-806192593ec1"
+			},
+			"data": {
+				"prompt": "Swipe up to see more",
+				"items": [
+					{
+						"content": "fit_content_assets/GE_Mod4_AS-gender_xcrehx.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>The story so far </strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "185149c2-8caa-4247-9f47-f2ca5b049a89",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "185149c2-8caa-4247-9f47-f2ca5b049a89"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "# Here’s a quick reminder of the characters in the story.  \n"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ca246164-1d86-4ae4-b0c5-23ac18b34ec7",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ca246164-1d86-4ae4-b0c5-23ac18b34ec7"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowthwider-NEW_PG_Mod4_Asta_vtk9yy.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowthwider-NEW_PG_Mod4_Asta_vtk9yy.jpg",
+						"caption": "# Asta\nAsta is 29. She didn’t go to secondary school and cannot read or write well. She had her first child aged 16. She fled her home when she was 18 with her baby daughter and her mother, after rebels attacked her village. ",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7fbe25a0-87ea-47a7-88e6-180e24961574",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7fbe25a0-87ea-47a7-88e6-180e24961574"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/persgrowthwider-NEW_PG_Mod4_Asta_vtk9yy.jpg",
+						"caption": "## Asta has been living in a camp for displaced people for five years. Her partner is away for long periods, looking for work. "
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4f205767-190a-43a0-956e-3b6967b78bf6",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4f205767-190a-43a0-956e-3b6967b78bf6"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowth-wider-NEW_PG_Mod4_halima_cclwzz.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowth-wider-NEW_PG_Mod4_halima_cclwzz.jpg",
+						"caption": "# Halima\nHalima is Asta’s older daughter. She is 13. She was a baby when Asta fled her village. She has been living in the displaced camp since she was 8. She goes to school but there are 110 children in the class and it’s hard for her to learn. \n\n",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d4223874-0eef-4a86-ba06-f4d6335b7662",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d4223874-0eef-4a86-ba06-f4d6335b7662"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowth-NEW_PG_Mod4_fatima_e2iolx.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowth-NEW_PG_Mod4_fatima_e2iolx.jpg",
+						"caption": "# Fatima\nFatima is Asta’s younger daughter. She is 7. She has been living in the camp since she was 2. She is mischievous and likes to play with the other children in the camp. She is good at football and plays in a girls’ team organized by a local NGO. \n\n\n",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "744b6873-236e-4e3c-aba7-a579b122fb3f",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "744b6873-236e-4e3c-aba7-a579b122fb3f"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowth-NEW_PG_Mod4_cha_clihh4.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowth-NEW_PG_Mod4_cha_clihh4.jpg",
+						"caption": "# Cha\nCha is Asta’s son. He is 5 and was born in the camp. He is a quiet boy. \n",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "13a0a5e3-662b-4cf3-bf31-fbd6ba775236",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "13a0a5e3-662b-4cf3-bf31-fbd6ba775236"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowthNEW_PG_Mod4_safa_o3xalp.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowthNEW_PG_Mod4_safa_o3xalp.jpg",
+						"caption": "# Safa\nSafa is Asta’s mother, the kids’ grandma. She is 52. She has a fistula and cannot walk far or travel far away from home. ",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "97c8170f-4958-440a-b2a3-d65890ab681f",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "97c8170f-4958-440a-b2a3-d65890ab681f"
+			},
+			"data": {
+				"doneText": "Continue",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/persgrowth-NEW_PG_Mod4_michael_uo6yqm.jpg",
+				"prompt": "Tap the picture",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/persgrowth-NEW_PG_Mod4_michael_uo6yqm.jpg",
+						"caption": "# Michael\nMichael is Asta’s partner and father of Fatima and Cha. He is 35. He is absent for long periods as he tries to find work. ",
+						"narration": null,
+						"region": {
+							"yMax": 0.9485345458984376,
+							"xMax": 0.8102524770100911,
+							"yMin": 0.04706298828125,
+							"xMin": 0.20590061543782545
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e0067cb7-94dd-44e6-be00-426ee9bb656c",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e0067cb7-94dd-44e6-be00-426ee9bb656c"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/GE_Mod4_AS5c-gender_rxzp6t.jpg",
+						"caption": "## When we left Asta at the end of the Personal Growth course, she had just decided to sign up to the SCE programme – despite the barriers she faced. \n"
+					},
+					{
+						"image": "",
+						"caption": "## Let’s look at those barriers again, keeping in mind gender norms and gender roles. <br> <br>** In other words: would a man face the same barriers?**\n"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "13bd97e1-892c-41e7-bd03-ba3f18b8688e",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Lack of time due to childcare and domestic work \n",
+							"content": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+							"questionId": "0a25f674-9807-4bc4-9ebf-bb0b9fc77837",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Barrier for women</p>",
+								"correct": true,
+								"answerId": "d3b90864-4deb-4445-841a-aa6b5027f6f8",
+								"type": "text"
+							},
+							{
+								"content": "<p>Barrier for men</p>",
+								"correct": false,
+								"answerId": "b004d2e3-ec63-449f-870a-63cf88f1da71",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "13bd97e1-892c-41e7-bd03-ba3f18b8688e"
+			},
+			"data": {
+				"buttonText": "Lack of time due to childcare and domestic work \n",
+				"categories": [
+					{
+						"text": "<p>Barrier for women</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Barrier for men</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "Most childcare and domestic work are done by women, so this is more often a barrier for women. ",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "bc9fa227-0f62-4592-9aa4-e61299542a9e",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Feeling reluctant to spend time on themselves rather than on their family</p>",
+							"content": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+							"questionId": "f0d9d136-5fec-4e79-a620-63d875bd0939",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Barrier for women</p>",
+								"correct": true,
+								"answerId": "4aaef262-1af8-4c53-8f9c-3417ba2792a3",
+								"type": "text"
+							},
+							{
+								"content": "<p>Barrier for men</p>",
+								"correct": false,
+								"answerId": "ee99daa5-d253-4528-9c31-53939a138e8f",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "bc9fa227-0f62-4592-9aa4-e61299542a9e"
+			},
+			"data": {
+				"buttonText": "<p>Feeling reluctant to spend time on themselves rather than on their family</p>",
+				"categories": [
+					{
+						"text": "<p>Barrier for women</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Barrier for men</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "Women are often socialized to believe that all their time should be devoted to their family, so this is more often a barrier for women.\n",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1b509a1c-044e-4b30-94bd-9505750f61d6",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Lack of confidence because they left school early due to pregnancy and early marriage</p>",
+							"content": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+							"questionId": "2681cd16-e16b-4d49-a4db-3f95d6ab819f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Barrier for women</p>",
+								"correct": true,
+								"answerId": "843505ae-1321-48d2-a378-30a77004861b",
+								"type": "text"
+							},
+							{
+								"content": "<p>Barrier for men</p>",
+								"correct": false,
+								"answerId": "807ff3db-6cf0-4961-8efa-009434c12d3b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1b509a1c-044e-4b30-94bd-9505750f61d6"
+			},
+			"data": {
+				"buttonText": "<p>Lack of confidence because they left school early due to pregnancy and early marriage</p>",
+				"categories": [
+					{
+						"text": "<p>Barrier for women</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Barrier for men</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "Boys do not get pregnant and tend not to be married as young as girls are, so this is a barrier for women. ",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b26fd578-81fb-4fb0-aec9-4061c50e6011",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "Social disapproval about spending time outside the home",
+							"content": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+							"questionId": "4fc17919-9a03-4ec1-8010-cccbabe719ba",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Barrier for women</p>",
+								"correct": true,
+								"answerId": "6a385934-6045-4ad8-95e2-7b81b85534f4",
+								"type": "text"
+							},
+							{
+								"content": "<p>Barrier for men</p>",
+								"correct": false,
+								"answerId": "939ce73d-1f9a-4f42-9e8b-bd4192bf85cf",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b26fd578-81fb-4fb0-aec9-4061c50e6011"
+			},
+			"data": {
+				"buttonText": "Social disapproval about spending time outside the home",
+				"categories": [
+					{
+						"text": "<p>Barrier for women</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>Barrier for men</p>",
+						"correct": false
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "It is usually very acceptable for men to spend time outside the home, working, socializing or pursuing training, so this is a barrier for women.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "ed354207-a523-464e-8e3e-a56a98ae0abc",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>Feeling like they have to go out to work to earn money for the family.</p>",
+							"content": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+							"questionId": "8b12e9ae-e78a-41e8-983c-e7101350c3da",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>Barrier for women</p>",
+								"correct": false,
+								"answerId": "70e8dc75-1c49-43ff-8b5f-5a56e99ca109",
+								"type": "text"
+							},
+							{
+								"content": "<p>Barrier for men</p>",
+								"correct": true,
+								"answerId": "0367dcae-6325-45c9-8a9c-99eeff6df418",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ed354207-a523-464e-8e3e-a56a98ae0abc"
+			},
+			"data": {
+				"buttonText": "<p>Feeling like they have to go out to work to earn money for the family.</p>",
+				"categories": [
+					{
+						"text": "<p>Barrier for women</p>",
+						"correct": false
+					},
+					{
+						"text": "<p>Barrier for men</p>",
+						"correct": true
+					}
+				],
+				"doneText": "Continue",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "Not quite...",
+					"correct": "That's correct!",
+					"text": "<p>Men often feel they should be the primary income earners and should be the 'providers' for their family, so this is more often a barrier for men.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "Drag to the correct category",
+				"title": "Drag each barrier according to whether you think it’s more often a barrier for women or a barrier for men. ",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b6358fce-5104-4cd3-bbed-6e8590909e7d",
+			"type": "exit",
+			"subtype": "default",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "b6358fce-5104-4cd3-bbed-6e8590909e7d"
+			},
+			"data": {
+				"content": "## We'll review more of Asta's story next.",
+				"buttonText": "Exit Lesson",
+				"title": "Amazing!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "The story so far",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6105723244a836c7eee09"
+}
